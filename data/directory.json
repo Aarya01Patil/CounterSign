@@ -1,0 +1,965 @@
+{
+ "company": "Fernhill Labs (fictional)",
+ "users": [
+  {
+   "upn": "helen.park@fernhill.example",
+   "name": "Helen Park",
+   "title": "Chief Executive",
+   "dept": "Leadership",
+   "manager": null,
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Board-Papers",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E5",
+    "Microsoft_365_Copilot"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "priya.nair@fernhill.example",
+   "name": "Priya Nair",
+   "title": "Finance Manager",
+   "dept": "Finance",
+   "manager": "helen.park@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Finance-Team",
+    "Finance-Reports",
+    "Board-Papers",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E5"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "tom.becker@fernhill.example",
+   "name": "Tom Becker",
+   "title": "Sales Manager",
+   "dept": "Sales",
+   "manager": "helen.park@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Sales-Team",
+    "Customer-Contracts",
+    "VPN-Users",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "grace.obi@fernhill.example",
+   "name": "Grace Obi",
+   "title": "HR Manager",
+   "dept": "HR",
+   "manager": "helen.park@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "HR-Team",
+    "HR-Confidential",
+    "Payroll-Data",
+    "Board-Papers",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E5"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "daniel.reyes@fernhill.example",
+   "name": "Daniel Reyes",
+   "title": "Engineering Manager",
+   "dept": "Engineering",
+   "manager": "helen.park@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Engineering-Team",
+    "Source-Code-Write",
+    "VPN-Users",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3",
+    "PROJECTPROFESSIONAL"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "lena.fischer@fernhill.example",
+   "name": "Lena Fischer",
+   "title": "Marketing Manager",
+   "dept": "Marketing",
+   "manager": "helen.park@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Marketing-Team",
+    "Design-Guild",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3",
+    "Microsoft_365_Copilot"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "sofia.marino@fernhill.example",
+   "name": "Sofia Marino",
+   "title": "Operations Manager",
+   "dept": "Operations",
+   "manager": "helen.park@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Operations-Team",
+    "Project-Aurora",
+    "Project-Aurora-Leads",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3",
+    "VISIOCLIENT",
+    "PROJECTPROFESSIONAL"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "omar.haddad@fernhill.example",
+   "name": "Omar Haddad",
+   "title": "IT Manager",
+   "dept": "IT",
+   "manager": "helen.park@fernhill.example",
+   "admin_roles": [
+    "Global Administrator"
+   ],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Tier1-Admins",
+    "VPN-Users",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E5"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "nadia.ali@fernhill.example",
+   "name": "Nadia Ali",
+   "title": "IT Support Analyst",
+   "dept": "IT",
+   "manager": "omar.haddad@fernhill.example",
+   "admin_roles": [
+    "User Administrator"
+   ],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Helpdesk-Operators",
+    "VPN-Users",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "victor.chen@fernhill.example",
+   "name": "Victor Chen",
+   "title": "Security Engineer",
+   "dept": "IT",
+   "manager": "omar.haddad@fernhill.example",
+   "admin_roles": [
+    "Security Administrator"
+   ],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Tier1-Admins",
+    "VPN-Users",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E5"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "james.wood@fernhill.example",
+   "name": "James Wood",
+   "title": "Accountant",
+   "dept": "Finance",
+   "manager": "priya.nair@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Finance-Team",
+    "Finance-Reports",
+    "VPN-Users",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3",
+    "POWER_BI_PRO"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "aisha.khan@fernhill.example",
+   "name": "Aisha Khan",
+   "title": "Payroll Specialist",
+   "dept": "Finance",
+   "manager": "priya.nair@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Finance-Team",
+    "Payroll-Data",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "ben.carter@fernhill.example",
+   "name": "Ben Carter",
+   "title": "Financial Analyst",
+   "dept": "Finance",
+   "manager": "priya.nair@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Finance-Team",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3",
+    "POWER_BI_PRO"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "alex.kim@fernhill.example",
+   "name": "Alex Kim",
+   "title": "Account Executive",
+   "dept": "Sales",
+   "manager": "tom.becker@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Sales-Team",
+    "Customer-Contracts",
+    "All-Company-News",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "maria.lopez@fernhill.example",
+   "name": "Maria Lopez",
+   "title": "Account Executive",
+   "dept": "Sales",
+   "manager": "tom.becker@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Sales-Team",
+    "VPN-Users",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "ryan.scott@fernhill.example",
+   "name": "Ryan Scott",
+   "title": "Sales Development Rep",
+   "dept": "Sales",
+   "manager": "tom.becker@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Sales-Team",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "chloe.martin@fernhill.example",
+   "name": "Chloe Martin",
+   "title": "Sales Operations",
+   "dept": "Sales",
+   "manager": "tom.becker@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Sales-Team",
+    "Social-Club",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "zara.hussain@fernhill.example",
+   "name": "Zara Hussain",
+   "title": "Sales Development Rep",
+   "dept": "Sales",
+   "manager": "tom.becker@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": null,
+   "groups": [
+    "All-Employees"
+   ],
+   "licenses": [],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "emma.jones@fernhill.example",
+   "name": "Emma Jones",
+   "title": "Content Lead",
+   "dept": "Marketing",
+   "manager": "lena.fischer@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Marketing-Team",
+    "Design-Guild",
+    "Project-Aurora",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "alex.kim2@fernhill.example",
+   "name": "Alex Kim",
+   "title": "Graphic Designer",
+   "dept": "Marketing",
+   "manager": "lena.fischer@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Marketing-Team",
+    "Design-Guild",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "sam.patel@fernhill.example",
+   "name": "Sam Patel",
+   "title": "Senior Developer",
+   "dept": "Engineering",
+   "manager": "daniel.reyes@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Engineering-Team",
+    "Source-Code-Write",
+    "VPN-Users",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "yuki.tanaka@fernhill.example",
+   "name": "Yuki Tanaka",
+   "title": "Systems Architect",
+   "dept": "Engineering",
+   "manager": "daniel.reyes@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Engineering-Team",
+    "Source-Code-Write",
+    "Project-Aurora",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3",
+    "VISIOCLIENT"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "noah.williams@fernhill.example",
+   "name": "Noah Williams",
+   "title": "Junior Developer",
+   "dept": "Engineering",
+   "manager": "daniel.reyes@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Engineering-Team",
+    "All-Employees"
+   ],
+   "licenses": [],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "fatima.zahra@fernhill.example",
+   "name": "Fatima Zahra",
+   "title": "Contract Developer",
+   "dept": "Engineering",
+   "manager": "daniel.reyes@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": null,
+   "groups": [
+    "Engineering-Team",
+    "All-Contractors"
+   ],
+   "licenses": [],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "liam.murphy@fernhill.example",
+   "name": "Liam Murphy",
+   "title": "Test Engineer",
+   "dept": "Engineering",
+   "manager": "daniel.reyes@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Engineering-Team",
+    "VPN-Users",
+    "Social-Club",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "olivia.brown@fernhill.example",
+   "name": "Olivia Brown",
+   "title": "HR Advisor",
+   "dept": "HR",
+   "manager": "grace.obi@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "HR-Team",
+    "HR-Confidential",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "ethan.clark@fernhill.example",
+   "name": "Ethan Clark",
+   "title": "Recruiter",
+   "dept": "HR",
+   "manager": "grace.obi@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "HR-Team",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "sam.taylor@fernhill.example",
+   "name": "Sam Taylor",
+   "title": "Logistics Coordinator",
+   "dept": "Operations",
+   "manager": "sofia.marino@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Operations-Team",
+    "Project-Aurora",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "diego.santos@fernhill.example",
+   "name": "Diego Santos",
+   "title": "Warehouse Lead",
+   "dept": "Operations",
+   "manager": "sofia.marino@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": true,
+   "usage_location": "GB",
+   "groups": [
+    "Operations-Team",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "ingrid.larsen@fernhill.example",
+   "name": "Ingrid Larsen",
+   "title": "Facilities Coordinator",
+   "dept": "Operations",
+   "manager": "sofia.marino@fernhill.example",
+   "admin_roles": [],
+   "enabled": true,
+   "synced": true,
+   "usage_location": "GB",
+   "groups": [
+    "Operations-Team",
+    "VPN-Users",
+    "All-Employees"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  },
+  {
+   "upn": "marcus.lee@fernhill.example",
+   "name": "Marcus Lee",
+   "title": "Inventory Analyst",
+   "dept": "Operations",
+   "manager": "sofia.marino@fernhill.example",
+   "admin_roles": [],
+   "enabled": false,
+   "synced": false,
+   "usage_location": "GB",
+   "groups": [
+    "Operations-Team"
+   ],
+   "licenses": [
+    "SPE_E3"
+   ],
+   "mfa_methods": [
+    "Microsoft Authenticator",
+    "Phone"
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "All-Company-News",
+   "description": "Company announcements by email",
+   "access": "open",
+   "dynamic": false,
+   "owners": [
+    "grace.obi@fernhill.example"
+   ]
+  },
+  {
+   "name": "Social-Club",
+   "description": "Social events and clubs",
+   "access": "open",
+   "dynamic": false,
+   "owners": [
+    "chloe.martin@fernhill.example"
+   ]
+  },
+  {
+   "name": "Sales-Team",
+   "description": "Shared space for Sales",
+   "access": "open",
+   "dynamic": false,
+   "owners": [
+    "tom.becker@fernhill.example"
+   ]
+  },
+  {
+   "name": "Marketing-Team",
+   "description": "Shared space for Marketing",
+   "access": "open",
+   "dynamic": false,
+   "owners": [
+    "lena.fischer@fernhill.example"
+   ]
+  },
+  {
+   "name": "Engineering-Team",
+   "description": "Shared space for Engineering",
+   "access": "open",
+   "dynamic": false,
+   "owners": [
+    "daniel.reyes@fernhill.example"
+   ]
+  },
+  {
+   "name": "Operations-Team",
+   "description": "Shared space for Operations",
+   "access": "open",
+   "dynamic": false,
+   "owners": [
+    "sofia.marino@fernhill.example"
+   ]
+  },
+  {
+   "name": "Finance-Team",
+   "description": "Shared space for Finance, no sensitive files",
+   "access": "open",
+   "dynamic": false,
+   "owners": [
+    "priya.nair@fernhill.example"
+   ]
+  },
+  {
+   "name": "HR-Team",
+   "description": "Shared space for HR, no sensitive files",
+   "access": "open",
+   "dynamic": false,
+   "owners": [
+    "grace.obi@fernhill.example"
+   ]
+  },
+  {
+   "name": "Design-Guild",
+   "description": "Design community and brand templates",
+   "access": "open",
+   "dynamic": false,
+   "owners": [
+    "emma.jones@fernhill.example"
+   ]
+  },
+  {
+   "name": "Project-Aurora",
+   "description": "Working group for the Aurora warehouse project",
+   "access": "open",
+   "dynamic": false,
+   "owners": [
+    "sofia.marino@fernhill.example"
+   ]
+  },
+  {
+   "name": "Project-Aurora-Leads",
+   "description": "Budget and supplier decisions for Aurora",
+   "access": "restricted",
+   "dynamic": false,
+   "owners": [
+    "sofia.marino@fernhill.example"
+   ]
+  },
+  {
+   "name": "Finance-Reports",
+   "description": "Monthly accounts and forecasts",
+   "access": "restricted",
+   "dynamic": false,
+   "owners": [
+    "priya.nair@fernhill.example"
+   ]
+  },
+  {
+   "name": "Payroll-Data",
+   "description": "Salary and bank details",
+   "access": "restricted",
+   "dynamic": false,
+   "owners": [
+    "grace.obi@fernhill.example"
+   ]
+  },
+  {
+   "name": "HR-Confidential",
+   "description": "Employee case files",
+   "access": "restricted",
+   "dynamic": false,
+   "owners": [
+    "grace.obi@fernhill.example"
+   ]
+  },
+  {
+   "name": "Source-Code-Write",
+   "description": "Permission to change product source code",
+   "access": "restricted",
+   "dynamic": false,
+   "owners": [
+    "daniel.reyes@fernhill.example"
+   ]
+  },
+  {
+   "name": "Customer-Contracts",
+   "description": "Signed customer contracts and pricing",
+   "access": "restricted",
+   "dynamic": false,
+   "owners": [
+    "tom.becker@fernhill.example"
+   ]
+  },
+  {
+   "name": "VPN-Users",
+   "description": "Remote access to the office network",
+   "access": "restricted",
+   "dynamic": false,
+   "owners": [
+    "omar.haddad@fernhill.example"
+   ]
+  },
+  {
+   "name": "Board-Papers",
+   "description": "Board meeting papers",
+   "access": "restricted",
+   "dynamic": false,
+   "owners": [
+    "helen.park@fernhill.example"
+   ]
+  },
+  {
+   "name": "Helpdesk-Operators",
+   "description": "Gives the holder password reset rights over staff",
+   "access": "admin",
+   "dynamic": false,
+   "owners": [
+    "omar.haddad@fernhill.example"
+   ]
+  },
+  {
+   "name": "Tier1-Admins",
+   "description": "Gives the holder server administrator rights",
+   "access": "admin",
+   "dynamic": false,
+   "owners": [
+    "omar.haddad@fernhill.example"
+   ]
+  },
+  {
+   "name": "All-Employees",
+   "description": "Every permanent employee, filled in automatically",
+   "access": "open",
+   "dynamic": true,
+   "owners": [
+    "grace.obi@fernhill.example"
+   ]
+  },
+  {
+   "name": "All-Contractors",
+   "description": "Every contractor, filled in automatically",
+   "access": "open",
+   "dynamic": true,
+   "owners": [
+    "grace.obi@fernhill.example"
+   ]
+  }
+ ],
+ "licenses": [
+  {
+   "sku": "SPE_E3",
+   "name": "Microsoft 365 E3",
+   "tier": "standard",
+   "available": 5
+  },
+  {
+   "sku": "SPE_E5",
+   "name": "Microsoft 365 E5",
+   "tier": "premium",
+   "available": 2
+  },
+  {
+   "sku": "POWER_BI_PRO",
+   "name": "Power BI Pro",
+   "tier": "standard",
+   "available": 4
+  },
+  {
+   "sku": "VISIOCLIENT",
+   "name": "Visio Plan 2",
+   "tier": "premium",
+   "available": 3
+  },
+  {
+   "sku": "PROJECTPROFESSIONAL",
+   "name": "Project Plan 3",
+   "tier": "premium",
+   "available": 0
+  },
+  {
+   "sku": "Microsoft_365_Copilot",
+   "name": "Microsoft 365 Copilot",
+   "tier": "premium",
+   "available": 0
+  }
+ ]
+}

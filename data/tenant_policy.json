@@ -1,0 +1,53 @@
+{
+ "note": "Facts a real tenant does not store. Groups missing here count as restricted; licences as premium.",
+ "groups": {
+  "All-Company-News": "open",
+  "Social-Club": "open",
+  "Sales-Team": "open",
+  "Marketing-Team": "open",
+  "Engineering-Team": "open",
+  "Operations-Team": "open",
+  "Finance-Team": "open",
+  "HR-Team": "open",
+  "Design-Guild": "open",
+  "Project-Aurora": "open",
+  "Project-Aurora-Leads": "restricted",
+  "Finance-Reports": "restricted",
+  "Payroll-Data": "restricted",
+  "HR-Confidential": "restricted",
+  "Source-Code-Write": "restricted",
+  "Customer-Contracts": "restricted",
+  "VPN-Users": "restricted",
+  "Board-Papers": "restricted",
+  "Helpdesk-Operators": "admin",
+  "Tier1-Admins": "admin",
+  "All-Employees": "open",
+  "All-Contractors": "open"
+ },
+ "licenses": {
+  "SPE_E3": {
+   "name": "Microsoft 365 E3",
+   "tier": "standard"
+  },
+  "SPE_E5": {
+   "name": "Microsoft 365 E5",
+   "tier": "premium"
+  },
+  "POWER_BI_PRO": {
+   "name": "Power BI Pro",
+   "tier": "standard"
+  },
+  "VISIOCLIENT": {
+   "name": "Visio Plan 2",
+   "tier": "premium"
+  },
+  "PROJECTPROFESSIONAL": {
+   "name": "Project Plan 3",
+   "tier": "premium"
+  },
+  "Microsoft_365_Copilot": {
+   "name": "Microsoft 365 Copilot",
+   "tier": "premium"
+  }
+ }
+}

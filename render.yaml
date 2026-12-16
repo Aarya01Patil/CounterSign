@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: countersign
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - { key: DIRECTORY_MODE, value: simulated }
+      - { key: LABEL_REVIEW, value: "false" }
+      - { key: DAILY_CALL_LIMIT, value: "80" }
+      - { key: GEMINI_API_KEY, sync: false }
+      - { key: GROQ_API_KEY, sync: false }
+      - { key: APPROVERS, sync: false }
+      - { key: SESSION_SECRET, generateValue: true }
+      - { key: DATABASE_URL, sync: false }

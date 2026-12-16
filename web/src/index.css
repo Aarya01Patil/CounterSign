@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/overpass";
+@import "@fontsource-variable/public-sans";
+@import "@fontsource-variable/overpass-mono";
+@import "@fontsource/mr-dafoe/latin.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* Overpass is drawn from road-sign lettering, Public Sans from government forms: both suit a work permit. */
+@theme inline {
+  --font-sans: "Public Sans Variable", "Segoe UI", system-ui, sans-serif;
+  --font-heading: "Overpass Variable", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Overpass Mono Variable", ui-monospace, Consolas, monospace;
+  --font-hand: "Mr Dafoe", "Segoe Script", cursive;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--foreground);
+  --color-popover: var(--card);
+  --color-popover-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--muted);
+  --color-secondary-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--foreground);
+  --color-destructive: var(--bad);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-pine: var(--pine);
+  --color-sun: #f7c948;
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-permission: var(--permission);
+  --color-reasoning: var(--reasoning);
+  --color-missing: var(--missing);
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+}
+
+:root {
+  color-scheme: light;
+  --background: #eaeeeb; --foreground: #15201b; --card: #ffffff; --muted: #f2f5f3; --muted-foreground: #4f5e57;
+  --accent: #dcebe4; --border: #d1d9d4; --input: #a9b6af; --ring: #c48a00;
+  --primary: #0d5b49; --primary-foreground: #ffffff; --pine: #0a3b30;
+  --good: #006c10; --good-soft: #e0f3e2; --warn: #7a4b00; --warn-soft: #fdf0cf; --bad: #a82324; --bad-soft: #fbe4e2;
+  --permission: #257de0; --reasoning: #f47230; --missing: #00b894;
+}
+.dark {
+  color-scheme: dark;
+  --background: #0d1412; --foreground: #ecf1ee; --card: #17201c; --muted: #111916; --muted-foreground: #a3b0aa;
+  --accent: #1c332b; --border: #2d3933; --input: #4c5b54; --ring: #f7c948;
+  --primary: #37ab8c; --primary-foreground: #06130f; --pine: #08271f;
+  --good: #6fdc83; --good-soft: #163220; --warn: #f5c65d; --warn-soft: #372b10; --bad: #ff9c97; --bad-soft: #3d1d1c;
+  --permission: #338ced; --reasoning: #e76624; --missing: #00a888;
+}
+
+@layer base {
+  * { @apply border-border; }
+  body { @apply bg-background font-sans text-[15px] leading-normal text-foreground antialiased; }
+  h1, h2, h3 { @apply font-heading font-bold tracking-[-0.01em]; text-wrap: balance; }
+  a, button, summary, select { @apply outline-none; }
+  :focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+  main:focus-visible { outline: none; }
+  button:not(:disabled), summary, select { cursor: pointer; }
+  ::selection { background: #f7c948; color: #15201b; }
+}
+
+@utility hazard {
+  background: repeating-linear-gradient(-45deg, #f7c948 0 14px, #15201b 14px 28px);
+}
+@utility panel {
+  @apply rounded-xl border bg-card p-5 sm:p-6;
+}
+@utility text-link {
+  @apply font-medium text-primary underline underline-offset-3;
+}
