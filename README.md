@@ -26,8 +26,10 @@ Open http://localhost:8010. It works without any keys, using simple keyword rule
 | Planner | Correct plans, 120 test tickets | Status |
 |---|---|---|
 | Keyword rules (not AI) | 58% (70 of 120), likely range 49% to 67% | Measured |
-| Gemini 3.5 Flash-Lite | – | Scoring in progress, see [the results page](docs/RESULTS.md) |
+| Gemini 3.5 Flash-Lite | **90% (108 of 120)**, likely range 83% to 94% | Measured |
 | Groq gpt-oss-120b | – | Scoring in progress, see [the results page](docs/RESULTS.md) |
+
+Gemini's 12 wrong plans: 7 permission, 5 reasoning, 0 missing capability. 8 would have made a wrong change. The policy check stopped 8, leaving 0 for the reviewer to catch.
 
 The keyword rules are the score an AI has to beat. Their 50 wrong plans split like this:
 
