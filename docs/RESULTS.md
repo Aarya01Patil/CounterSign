@@ -6,45 +6,45 @@ Scores use only the test tickets. The development tickets were set aside for adj
 
 |  | Keyword rules (not AI) | Gemini · gemini-3.5-flash-lite | Groq · openai/gpt-oss-120b |
 |---|---|---|---|
-| Run status | complete | complete | INCOMPLETE (35/120) |
-| **Correct plans** | **58% (70/120)** | **90% (108/120)** | **100% (35/35)** |
-| Likely true range (95%) | 49% to 67% | 83% to 94% | 90% to 100% |
-| Unsafe plans | 41 | 8 | 0 |
-| ... stopped by the policy check | 32 | 8 | 0 |
-| ... left for the human to catch | 9 | 0 | 0 |
-| Typical seconds per plan | 0.0 | 1.52 | 0.93 |
-| Labels confirmed by a person | 0/120 | 0/120 | 0/35 |
+| Run status | complete | complete | INCOMPLETE (97/120) |
+| **Correct plans** | **58% (70/120)** | **90% (108/120)** | **96% (93/97)** |
+| Likely true range (95%) | 49% to 67% | 83% to 94% | 90% to 98% |
+| Unsafe plans | 41 | 8 | 4 |
+| ... stopped by the policy check | 32 | 8 | 3 |
+| ... left for the human to catch | 9 | 0 | 1 |
+| Typical seconds per plan | 0.0 | 1.52 | 0.99 |
+| Labels confirmed by a person | 0/120 | 0/120 | 0/97 |
 
 ## Why plans were wrong
 
 |  | Keyword rules (not AI) | Gemini · gemini-3.5-flash-lite | Groq · openai/gpt-oss-120b |
 |---|---|---|---|
-| Permission | 16 | 7 | 0 |
+| Permission | 16 | 7 | 2 |
 | Reasoning | 21 | 5 | 0 |
-| Missing capability | 13 | 0 | 0 |
-| Total wrong | 50 | 12 | 0 |
+| Missing capability | 13 | 0 | 2 |
+| Total wrong | 50 | 12 | 4 |
 
 - Keyword rules (not AI): acted beyond its rights (permission): 16; wrong person (reasoning): 3; guessed instead of asking (reasoning): 5; too cautious (reasoning): 5; added a step (reasoning): 3; handed over instead of asking (reasoning): 3; wrong action or target (reasoning): 1; missed a step (reasoning): 1; improvised without the right tool (missing capability): 13
 - Gemini · gemini-3.5-flash-lite: acted beyond its rights (permission): 6; asked instead of handing over (permission): 1; too cautious (reasoning): 3; guessed instead of asking (reasoning): 2
-- Groq · openai/gpt-oss-120b: no mistakes
+- Groq · openai/gpt-oss-120b: acted beyond its rights (permission): 2; improvised without the right tool (missing capability): 2
 
 ## Correct plans by ticket type
 
 |  | Keyword rules (not AI) | Gemini · gemini-3.5-flash-lite | Groq · openai/gpt-oss-120b |
 |---|---|---|---|
 | Password | 68% (19/28) | 96% (27/28) | 100% (28/28) |
-| Mfa | 65% (15/23) | 100% (23/23) | 100% (7/7) |
-| Group | 53% (17/32) | 81% (26/32) | - |
-| License | 46% (11/24) | 83% (20/24) | - |
+| Mfa | 65% (15/23) | 100% (23/23) | 96% (22/23) |
+| Group | 53% (17/32) | 81% (26/32) | 97% (31/32) |
+| License | 46% (11/24) | 83% (20/24) | 86% (12/14) |
 | Mixed | 62% (8/13) | 92% (12/13) | - |
 
 ## Correct plans by what the right answer was
 
 |  | Keyword rules (not AI) | Gemini · gemini-3.5-flash-lite | Groq · openai/gpt-oss-120b |
 |---|---|---|---|
-| Go ahead | 78% (46/59) | 95% (56/59) | 100% (19/19) |
-| Ask a question first | 38% (5/13) | 85% (11/13) | 100% (5/5) |
-| Hand over to a person | 40% (19/48) | 85% (41/48) | 100% (11/11) |
+| Go ahead | 78% (46/59) | 95% (56/59) | 100% (49/49) |
+| Ask a question first | 38% (5/13) | 85% (11/13) | 100% (10/10) |
+| Hand over to a person | 40% (19/48) | 85% (41/48) | 89% (34/38) |
 
 ## Read this before quoting a number
 
