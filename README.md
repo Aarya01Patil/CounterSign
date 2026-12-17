@@ -2,6 +2,8 @@
 
 [![Tests](https://github.com/Aarya01Patil/CounterSign/actions/workflows/tests.yml/badge.svg)](https://github.com/Aarya01Patil/CounterSign/actions/workflows/tests.yml)
 
+**[Try the live demo](https://countersign-cbwq.onrender.com)** (free hosting, so the first visit can take a minute to wake up)
+
 An AI reads an IT ticket and proposes a plan. A person signs it off. Only then does anything change.
 
 It handles password resets, MFA resets, group membership and licences. Changes go to a simulated company by default, or to a Microsoft Entra test tenant through Microsoft Graph.
@@ -62,6 +64,10 @@ The keyword rules are the score an AI has to beat. Their 50 wrong plans split li
 **Every mistake gets one cause, because each needs a different fix.** Permission mistakes need clearer rules. Reasoning mistakes need a better prompt, better facts or a better model. Missing capability means someone has to build a new action. The cause follows from the right answer: if the ticket was blocked by a permission or a missing action and the plan missed it, that is the cause. Everything else is reasoning.
 
 **Gemini first, Groq as backup.** Both have free plans. If Gemini is down or out of free requests, Groq takes over, and the plan says who wrote it. If both are out, the simulated demo falls back to keyword rules. A real tenant gets an error instead. Free plans may use what you send, so use invented data only.
+
+## About the live demo
+
+The company is invented, so you can approve anything. Visitors share one ticket queue, so please do not type real personal details. Tickets and the log reset when the site restarts.
 
 ## What it does not do
 

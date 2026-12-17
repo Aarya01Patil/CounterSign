@@ -1,5 +1,7 @@
 # Deploy
 
+Live at https://countersign-cbwq.onrender.com, on Render's free plan. Every push to `main` updates it.
+
 **Put the simulated version online, not the one connected to a tenant.** Visitors can try everything and nothing real can change. Keep tenant mode on your own computer.
 
 GitHub builds and starts the container on every push, as an automatic check.
