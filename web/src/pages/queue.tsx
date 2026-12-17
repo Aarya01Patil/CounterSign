@@ -117,6 +117,7 @@ function Permit({ row, busy, secrets, act, simulated }: PermitProps) {
         <p className="font-heading text-sm font-semibold text-muted-foreground">Work permit {id}</p>
         <h2 className={cn("text-[26px] leading-tight", stamp && "pr-28 sm:pr-48")}>{title}</h2>
         <p className="mt-1 text-sm text-muted-foreground">Written by {row.plan_meta?.label}{p.outcome !== "execute" && `. Reason: ${REASON[p.reason_code]}`}</p>
+        {!!row.fallback_from?.length && <p className="mt-1 text-sm text-muted-foreground">Backup used: {row.fallback_from.join(" ")}</p>}
       </header>
       {n > 0 && <Part><Steps row={row} /></Part>}
       {secrets && (

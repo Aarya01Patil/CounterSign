@@ -3,7 +3,7 @@ WORKDIR /srv
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app app
-COPY data/directory.json data/tenant_policy.json data/tickets.json data/
+COPY data/directory.json data/tenant_policy.json data/tickets.json data/label_reviews.json data/
 COPY results results
 RUN useradd --create-home web && chown -R web data
 USER web

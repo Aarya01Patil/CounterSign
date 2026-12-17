@@ -304,7 +304,22 @@ def test_groq_takes_over_when_gemini_fails():
 def test_daily_call_limit():
     svc, _ = service_with(plan_of(outcome="ask", reason="needs_info"), ticket())
     svc.s = Settings(gemini_key="k", daily_call_limit=1)
+    svc.directory.mode = "graph"
     with pytest.raises(Refused, match="limit"):
+        svc.plan("IT-1", "test")
+    svc.directory.mode = "simulated"
+    row = svc.plan("IT-1", "test")
+    assert row["plan_meta"]["provider"] == "baseline" and "limit" in row["fallback_from"][0]
+
+
+def test_demo_still_gets_a_plan_when_every_ai_is_down():
+    made = {"gemini": FixedProvider(OutOfQuota("used up")), "groq": FixedProvider(OutOfQuota("used up"))}
+    svc = Service(Settings(gemini_key="k", groq_key="k"), Store("sqlite://"), SimulatedDirectory(), lambda n, s: made[n])
+    svc.create(ticket(), "test")
+    row = svc.plan("IT-1", "test")
+    assert row["plan_meta"]["provider"] == "baseline" and len(row["fallback_from"]) == 2
+    svc.directory.mode = "graph"
+    with pytest.raises(Refused, match="No AI service"):
         svc.plan("IT-1", "test")
 
 

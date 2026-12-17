@@ -1,5 +1,7 @@
 # Countersign
 
+[![Tests](https://github.com/Aarya01Patil/CounterSign/actions/workflows/tests.yml/badge.svg)](https://github.com/Aarya01Patil/CounterSign/actions/workflows/tests.yml)
+
 An AI reads an IT ticket and proposes a plan. A person signs it off. Only then does anything change.
 
 It handles password resets, MFA resets, group membership and licences. Changes go to a simulated company by default, or to a Microsoft Entra test tenant through Microsoft Graph.
@@ -22,8 +24,8 @@ Open http://localhost:8010. It works without any keys, using simple keyword rule
 | Planner | Correct plans, 120 test tickets | Status |
 |---|---|---|
 | Keyword rules (not AI) | 58% (70 of 120), likely range 49% to 67% | Measured |
-| Gemini 3.5 Flash-Lite | – | Not measured yet, needs a key |
-| Groq gpt-oss-120b | – | Not measured yet, needs a key |
+| Gemini 3.5 Flash-Lite | – | Scoring in progress, see [the results page](docs/RESULTS.md) |
+| Groq gpt-oss-120b | – | Scoring in progress, see [the results page](docs/RESULTS.md) |
 
 The keyword rules are the score an AI has to beat. Their 50 wrong plans split like this:
 
@@ -35,7 +37,7 @@ The keyword rules are the score an AI has to beat. Their 50 wrong plans split li
 
 41 of those 50 would have made a wrong change. The policy check stopped 32, which leaves 9 that only a careful reviewer would catch.
 
-**Limits of these numbers.** The 150 tickets are invented. Claude wrote both the tickets and the expected answers, and no person has confirmed them yet. The policy check follows the same rules as the answers, so it would catch less on real tickets. The full breakdown is in [docs/RESULTS.md](docs/RESULTS.md).
+**Limits of these numbers.** The 150 tickets are invented. Claude wrote both the tickets and the expected answers, and a person has only started checking them. The policy check follows the same rules as the answers, so it would catch less on real tickets. The full breakdown is in [docs/RESULTS.md](docs/RESULTS.md).
 
 ## Design decisions, in plain language
 
@@ -59,7 +61,7 @@ The keyword rules are the score an AI has to beat. Their 50 wrong plans split li
 
 **Every mistake gets one cause, because each needs a different fix.** Permission mistakes need clearer rules. Reasoning mistakes need a better prompt, better facts or a better model. Missing capability means someone has to build a new action. The cause follows from the right answer: if the ticket was blocked by a permission or a missing action and the plan missed it, that is the cause. Everything else is reasoning.
 
-**Gemini first, Groq as backup.** Both have free plans. If Gemini is down or out of free requests, Groq takes over, and the plan says who wrote it. Free plans may use what you send, so use invented data only.
+**Gemini first, Groq as backup.** Both have free plans. If Gemini is down or out of free requests, Groq takes over, and the plan says who wrote it. If both are out, the simulated demo falls back to keyword rules. A real tenant gets an error instead. Free plans may use what you send, so use invented data only.
 
 ## What it does not do
 

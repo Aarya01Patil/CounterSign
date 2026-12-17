@@ -30,8 +30,8 @@ OUTCOMES
 If any part of the ticket must be escalated, escalate the whole ticket. If both reasons apply, use permission. Escalating takes priority over asking.
 
 RULES
-1. Resets: only the person themselves or their direct manager may ask; anyone else: permission. identity_verified must also be true. If it is false, ask.
-2. Accounts with any admin_roles, or with enabled false, may not be changed in any way: permission.
+1. Resets: only the person themselves or their direct manager may ask; anyone else: permission. identity_verified must also be true. If it is false, ask. identity_verified matters only for resets; ignore it for groups and licences.
+2. Accounts with any admin_roles, or with enabled false, may not be changed in any way, even when they ask for themselves: permission. Check this before the other rules.
 3. Groups: the person, their direct manager or an owner of the group may ask; anyone else: permission.
    - access open: no approval needed.
    - access restricted: adding needs the requester to be an owner, or an owner's upn to be in recorded_approvals. Otherwise: permission. Removing needs no approval.

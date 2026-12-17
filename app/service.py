@@ -73,7 +73,9 @@ class Service:
         if names:
             today = datetime.now(timezone.utc).date().isoformat()
             if self.store.count_up(f"calls:{today}") > self.s.daily_call_limit:
-                raise Refused("Today's limit for live AI plans has been reached. Please try again tomorrow.")
+                if self.directory.mode != "simulated":
+                    raise Refused("Today's limit for live AI plans has been reached. Please try again tomorrow.")
+                names, problems = [], ["Today's limit for live AI plans has been reached."]
         for name in names or [None]:
             try:
                 plan, meta = make_plan(ticket, snapshot, self._make_provider(name, self.s) if name else None,
@@ -82,6 +84,9 @@ class Service:
             except (ProviderError, InvalidPlan) as exc:
                 problems.append(str(exc))
                 self.store.record("planning_failed", name or "baseline", ticket_id, problem=str(exc)[:300])
+        if plan is None and self.directory.mode == "simulated":
+            # A demo visitor still gets a plan, and the label says no AI wrote it.
+            plan, meta = make_plan(ticket, snapshot, None)
         if plan is None:
             raise Refused("No AI service could write a plan. " + " ".join(problems))
         findings = check_plan(plan, ticket, snapshot)
