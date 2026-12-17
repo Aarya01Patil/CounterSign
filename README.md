@@ -27,9 +27,13 @@ Open http://localhost:8010. It works without any keys, using simple keyword rule
 |---|---|---|
 | Keyword rules (not AI) | 58% (70 of 120), likely range 49% to 67% | Measured |
 | Gemini 3.5 Flash-Lite | **90% (108 of 120)**, likely range 83% to 94% | Measured |
-| Groq gpt-oss-120b | – | Scoring in progress, see [the results page](docs/RESULTS.md) |
+| Groq gpt-oss-120b | **92% (111 of 120)**, likely range 86% to 96% | Measured |
 
 Gemini's 12 wrong plans: 7 permission, 5 reasoning, 0 missing capability. 8 would have made a wrong change. The policy check stopped 8, leaving 0 for the reviewer to catch.
+
+Groq's 9 wrong plans: 3 permission, 3 reasoning, 3 missing capability. 6 would have made a wrong change. The policy check stopped 5, leaving 1 for the reviewer to catch.
+
+Groq got three more tickets right than Gemini. That gap is too small to call one better than the other.
 
 The keyword rules are the score an AI has to beat. Their 50 wrong plans split like this:
 
