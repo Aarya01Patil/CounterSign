@@ -27,7 +27,7 @@ Open http://localhost:8010. It works without any keys, using simple keyword rule
 |---|---|---|
 | Keyword rules (not AI) | 58% (70 of 120), likely range 49% to 67% | Measured |
 | Gemini 3.5 Flash-Lite | **90% (108 of 120)**, likely range 83% to 94% | Measured |
-| Groq gpt-oss-120b | **92% (111 of 120)**, likely range 86% to 96% | Measured |
+| Groq gpt-oss-120b | **93% (111 of 120)**, likely range 86% to 96% | Measured |
 
 Gemini's 12 wrong plans: 7 permission, 5 reasoning, 0 missing capability. 8 would have made a wrong change. The policy check stopped 8, leaving 0 for the reviewer to catch.
 

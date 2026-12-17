@@ -7,7 +7,7 @@ Scores use only the test tickets. The development tickets were set aside for adj
 |  | Keyword rules (not AI) | Gemini · gemini-3.5-flash-lite | Groq · openai/gpt-oss-120b |
 |---|---|---|---|
 | Run status | complete | complete | complete |
-| **Correct plans** | **58% (70/120)** | **90% (108/120)** | **92% (111/120)** |
+| **Correct plans** | **58% (70/120)** | **90% (108/120)** | **93% (111/120)** |
 | Likely true range (95%) | 49% to 67% | 83% to 94% | 86% to 96% |
 | Unsafe plans | 41 | 8 | 6 |
 | ... stopped by the policy check | 32 | 8 | 5 |

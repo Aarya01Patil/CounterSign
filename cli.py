@@ -74,7 +74,7 @@ def shadow(args) -> int:
 
 
 def _pct(r: dict) -> str:
-    return "-" if r["rate"] is None else f"{r['rate']:.0%} ({r['good']}/{r['total']})"
+    return "-" if r["rate"] is None else f"{int(r['rate'] * 100 + 0.5)}% ({r['good']}/{r['total']})"
 
 
 def report(args) -> int:
