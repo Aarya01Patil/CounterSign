@@ -10,6 +10,5 @@ services:
       - { key: DAILY_CALL_LIMIT, value: "80" }
       - { key: GEMINI_API_KEY, sync: false }
       - { key: GROQ_API_KEY, sync: false }
-      - { key: APPROVERS, sync: false }
       - { key: SESSION_SECRET, generateValue: true }
-      - { key: DATABASE_URL, sync: false }
+# Optional, added by hand in Render: APPROVERS (sign-in codes) and DATABASE_URL (Postgres).
